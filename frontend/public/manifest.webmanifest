@@ -1,0 +1,19 @@
+{
+  "name": "TIMEBANK - Skill Exchange Platform",
+  "short_name": "TIMEBANK",
+  "description": "Share skills, learn from others, and exchange time credits.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
